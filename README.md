@@ -11,9 +11,9 @@
 
 <br/>
 
-[![Latest release](https://img.shields.io/github/v/release/kushagrasinghx/BitChord?style=for-the-badge&labelColor=0d1117)](https://github.com/kushagrasinghx/BitChord/releases)
-[![License](https://img.shields.io/github/license/kushagrasinghx/BitChord?style=for-the-badge&labelColor=0d1117)](https://github.com/kushagrasinghx/BitChord/blob/main/LICENSE)
-[![Downloads](https://img.shields.io/github/downloads/kushagrasinghx/BitChord/total?style=for-the-badge&labelColor=0d1117)](https://github.com/kushagrasinghx/BitChord/releases)
+[![Latest release](https://img.shields.io/github/v/release/SliasVynn/BitChord?style=for-the-badge&labelColor=0d1117)](https://github.com/SliasVynn/BitChord/releases)
+[![License](https://img.shields.io/github/license/SliasVynn/BitChord?style=for-the-badge&labelColor=0d1117)](https://github.com/SliasVynn/BitChord/blob/main/LICENSE)
+[![Downloads](https://img.shields.io/github/downloads/SliasVynn/BitChord/total?style=for-the-badge&labelColor=0d1117)](https://github.com/SliasVynn/BitChord/releases)
 [![Listening now](https://api.bitchord.kushagrasingh.in/api/stats/live/badge.svg)](https://api.bitchord.kushagrasingh.in/api/stats/live)
 
 <br/>
@@ -89,7 +89,7 @@
 
 <h1><a id="download"></a>Download</h1>
 
-<a href="https://github.com/kushagrasinghx/BitChord/releases" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/JMcrafter26/badges@main/src/assets/supported/android/cozy.svg" alt="Download for Android" height="55"/></a>
+<a href="https://github.com/SliasVynn/BitChord/releases" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/JMcrafter26/badges@main/src/assets/supported/android/cozy.svg" alt="Download for Android" height="55"/></a>
 
 Grab a Melora release from the [Melora Releases](https://github.com/SliasVynn/BitChord/releases) page once a fork-specific build is published. The upstream BitChord APK is not a Melora build. Sideloading requires enabling "Install unknown apps" for whichever app you download it with.
 
